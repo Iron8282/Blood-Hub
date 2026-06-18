@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Blood Hub - Donor Registration</title>
+</head>
+<body>
+  <h2>Register as a Blood Donor</h2>
+  <form action="register.php" method="POST">
+    <input type="text" name="name" placeholder="Full Name" required><br><br>
+    <input type="number" name="age" placeholder="Age" required><br><br>
+    <label>Gender:</label>
+    <select name="gender" required>
+      <option>Male</option>
+      <option>Female</option>
+      <option>Other</option>
+    </select><br><br>
+    <input type="text" name="contact" placeholder="Contact Number" required><br><br>
+    <textarea name="address" placeholder="Address" required></textarea><br><br>
+    <label>Blood Group:</label>
+    <select name="blood_group" required>
+      <option>A+</option><option>A-</option>
+      <option>B+</option><option>B-</option>
+      <option>AB+</option><option>AB-</option>
+      <option>O+</option><option>O-</option>
+    </select><br><br>
+    <button type="submit">Register</button>
+  </form>
+</body>
+</html>
